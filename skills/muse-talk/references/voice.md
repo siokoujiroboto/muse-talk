@@ -9,9 +9,6 @@ The sample, 逆瀬川ちゃん, has one voice in every language, ready in `/home
 `voice.gguf` for Japanese, `voice.zh.json` for Chinese, `voice.json` for the others. For her, do section 1 for the
 engine, then section 4.
 
-**A recording** must be the user's own voice, or the voice of someone who agreed: the models' licenses forbid imitating
-a person without consent. Decline otherwise.
-
 ## 1. Set up the engine
 
 For Japanese, and to design a voice in words, irodori-cpu. It has its own skill; clone it and follow its "1. Set up,
