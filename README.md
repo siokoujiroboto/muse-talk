@@ -43,8 +43,6 @@ Later you can ask for things like these:
 - "Redo the shy face."
 - "Have Hal remember that my birthday is May 3."
 
-You may not imitate another person's voice without their consent (the licenses of the voice models).
-
 ## How it works
 
 ```text
